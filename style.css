@@ -1,0 +1,261 @@
+.maincontainer{
+    background-image: url('https://res.cloudinary.com/dn6nyozux/image/upload/v1729402774/enubhhleigzxnba87yym.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.flowericon{
+    height: 5vh;
+    color: brown;
+}
+#nav{
+    font-size: 2em;
+    font-weight: bold;
+}
+.homehead{
+    color: #ffffff;
+    font-weight: bold;
+    font-family: serif;
+    font-size: 45px;
+}
+.homepara{
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+
+}
+.homebuttton{
+    color: black;
+    background-color: #ffffff;
+    border-width: 0px;
+    height: 60px;
+    width: 180px;
+    font-family: Roboto;
+}
+.sectioncontainer1{
+    background-color: #ffffff;
+    height: 100%;
+}
+.sectioncontainer2{
+    background-color: #ffffff;
+    height: 100%;
+}
+.sectionhead1{
+    font-size: 20px;
+    color: brown;
+    font-weight: bold;
+    font-family: serif;
+}
+.sectionhead2{
+    font-size: 38px;
+    color: rgb(30, 30, 70);
+    font-weight: bold;
+    font-family: serif;
+}
+.sectionpara1{
+    color: rgba(111, 108, 108, 0.74);
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.sectionpara2{
+    font-size: 17px;
+    font-family: sans-serif;
+
+}
+.sectionbutton1{
+    color: #ffffff;
+    background-color: rgb(113, 39, 39);
+    border-width: 0px;
+    height: 60px;
+    width: 180px;
+}
+
+.sectionAboutcontainer{
+    background-image: url('https://res.cloudinary.com/dn6nyozux/image/upload/v1729321908/c3vc61amzoiyrtakvwez.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100%;
+}
+.about{
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.abouthead1{
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: bold;
+    font-family: serif;
+}
+.abouthead2{
+    font-size: 30px;
+    color: #ffffff;
+    font-weight: bold;
+    font-family: serif;
+}
+.aboutpara1{
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.aboutbutton{
+    color: black;
+    background-color: #ffffff;
+    border: 0px solid;
+    font-weight: bold;
+    font-family: Roboto;
+    height: 60px;
+    width: 180px;
+}
+.exploreMenuSection{
+    background-color: #ffffff;
+    height: 100%;
+}
+.discoverpara{
+    color: brown;
+    font-size: 1.5em;
+    text-align: center;
+}
+.selectmenu{
+    color: rgb(30, 30, 70);
+    font-size: 2em;
+    text-align: center;
+    font-family: serif;
+}
+.fooditem{
+    color: brown;
+    font-size: 18px;
+    font-family: serif;
+}
+.fooditempara {
+    color: rgba(111, 108, 108, 0.74);
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.weekspecialcontainer{
+    background-image: url('https://res.cloudinary.com/dn6nyozux/image/upload/v1729347951/wk552jk5zknbwpx8z9wo.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100%;
+    color: #ffffff;
+    font-family: serif;
+}
+.weekspecialhead{
+    color: #ffffff;
+    font-weight: bold;
+    font-family: serif;
+    font-size: 2em;
+}
+.thisweek{
+    text-align: center;
+}
+.message{
+    text-align: center;
+    margin-top: 30%;
+    font-size: 1.5em;
+    align-items: center;
+}
+@media (max-width:426px) {
+    .message {
+        margin-top: 5%;
+    }
+}.crown{
+    font-size: 4em;
+    color: brown;
+}
+.newspecial{
+    text-align: center;
+    font-size: 1.5em;
+}
+.special{
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.expriencecontainer{
+    background-image: url('https://res.cloudinary.com/dn6nyozux/image/upload/v1729435603/zothnevcs7evit1bwuqz.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100%;
+}
+.expriencehead{
+    color: #ffffff;
+    font-weight: bold;
+    font-family: serif;
+}
+.expriencepara{
+    color: #ffffff;
+    font-weight: bold;
+    font-family: serif;
+
+}
+.expriencebuttton{
+    color: black;
+    background-color: #ffffff;
+    border-width: 0px;
+    height: 60px;
+    width: 180px;
+    font-family: Roboto;
+}
+.recentnewscontainer{
+    background-color: #ffffff;
+    height: 100%;
+}
+.recenthead1{
+    text-decoration: underline;
+    font-size: 16px;
+    color: brown;
+    font-weight: bold;
+    font-family: serif;
+}
+.recenthead2{
+    font-size: 28px;
+    color: rgb(30, 30, 70);
+    font-weight: bold;
+    font-family: serif;
+}
+.recentpara1{
+    font-size: 15px;
+    color: rgba(111, 108, 108, 0.74);
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.recentbutton1{
+    color: brown;
+    border: 2px brown solid;
+    background-color: transparent;
+    height: 60px;
+    width: 180px;
+}
+.footercontainer{
+    background-color: rgb(2, 2, 17);
+    height: 100%;
+}
+.footerhead{
+    color: #ffffff;
+    font-family: serif;
+}
+.footerpara{
+    color: #ffffff;
+    font-family: serif;
+}
+.footerbutton{
+    text-align: center;
+    color: #ffffff;
+    background-color: rgb(113, 39, 39);
+    border-width: 0px;
+    height: 40px;
+    width: 240px;
+    font-family: serif;
+}
+.footericon{
+    color: #ffffff;
+    border-radius: 50%;
+    border-width: 0px;
+    background-color: transparent;
+}
